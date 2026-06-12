@@ -35,13 +35,13 @@ body{
   --border:rgba(255,255,255,0.09);
   --border-lime:rgba(180,224,64,0.2);
 }
- 
+
 /* LAYOUT */
 .app{display:flex;flex-direction:column;height:100vh;max-width:430px;margin:0 auto;}
 .screen{flex:1;overflow-y:auto;padding-bottom:80px;display:none;}
 .screen.active{display:block;}
 .screen::-webkit-scrollbar{display:none;}
- 
+
 /* BOTTOM NAV */
 .nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:430px;
   display:flex;background:rgba(13,18,9,0.95);border-top:0.5px solid var(--border);
@@ -53,20 +53,20 @@ body{
 .nav-add{background:var(--lime);border-radius:50%;width:44px;height:44px;margin-top:-16px;
   display:flex;align-items:center;justify-content:center;color:#0D1209;box-shadow:0 4px 16px rgba(180,224,64,0.4);}
 .nav-add svg{width:24px;height:24px;stroke:#0D1209;}
- 
+
 /* HOME SCREEN */
 .home-header{padding:56px 20px 16px;}
 .home-greeting{font-size:13px;color:var(--muted);margin-bottom:4px;}
 .home-title{font-size:24px;font-weight:700;letter-spacing:-0.5px;}
 .home-title em{color:var(--lime);font-style:normal;}
- 
+
 .balance-card{margin:0 16px 16px;background:var(--card);border-radius:24px;
   padding:20px;border:0.5px solid var(--border-lime);}
 .balance-label{font-size:12px;color:var(--muted);margin-bottom:6px;}
 .balance-amount{font-size:38px;font-weight:700;letter-spacing:-1.5px;line-height:1;}
 .balance-currency{font-size:20px;color:var(--muted);font-weight:400;}
 .balance-sub{font-size:12px;color:var(--muted);margin-top:4px;}
- 
+
 .stats-row{display:flex;gap:8px;margin-top:16px;}
 .stat-chip{flex:1;background:rgba(255,255,255,0.06);border-radius:14px;padding:10px 8px;}
 .stat-dot{width:6px;height:6px;border-radius:50%;margin-bottom:5px;}
@@ -75,11 +75,11 @@ body{
 .stat-chip.cushion-chip{border:0.5px solid rgba(240,192,64,0.2);background:rgba(240,192,64,0.06);cursor:pointer;}
 .cushion-bar-bg{height:3px;background:rgba(255,255,255,0.1);border-radius:2px;margin-top:6px;overflow:hidden;}
 .cushion-bar-fill{height:100%;background:var(--cushion);border-radius:2px;transition:width .5s;}
- 
+
 .section-header{display:flex;justify-content:space-between;align-items:center;padding:0 20px 10px;}
 .section-title{font-size:13px;font-weight:600;}
 .section-link{font-size:12px;color:var(--lime);cursor:pointer;}
- 
+
 .tx-list{padding:0 16px;}
 .tx-item{display:flex;align-items:center;gap:12px;padding:10px 0;
   border-bottom:0.5px solid var(--border);cursor:pointer;}
@@ -93,17 +93,17 @@ body{
 .tx-amount.neg{color:var(--expense);}
 .tx-amount.pos{color:var(--income);}
 .tx-amount.cush{color:var(--cushion);}
- 
+
 .empty-state{text-align:center;padding:40px 20px;color:var(--muted);font-size:14px;}
 .empty-emoji{font-size:40px;display:block;margin-bottom:12px;}
- 
+
 /* ADD SCREEN */
 .add-header{display:flex;align-items:center;padding:56px 20px 16px;}
 .add-title{flex:1;text-align:center;font-size:17px;font-weight:600;}
 .back-btn{width:36px;height:36px;background:rgba(255,255,255,0.08);border-radius:50%;
   display:flex;align-items:center;justify-content:center;cursor:pointer;border:none;color:var(--white);}
 .back-btn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
- 
+
 .type-toggle{display:flex;margin:0 20px 20px;background:rgba(255,255,255,0.07);
   border-radius:50px;padding:4px;}
 .type-btn{flex:1;padding:10px;border-radius:50px;font-size:13px;font-weight:500;
@@ -112,7 +112,7 @@ body{
 .type-btn.active-expense{background:var(--expense);color:#fff;}
 .type-btn.active-income{background:var(--income);color:#0D1209;}
 .type-btn.active-cushion{background:var(--cushion);color:#0D1209;}
- 
+
 .amount-display{text-align:center;padding:16px 20px 24px;}
 .amount-input-wrap{position:relative;display:inline-block;}
 .amount-big{font-size:52px;font-weight:700;letter-spacing:-2px;cursor:text;
@@ -122,7 +122,7 @@ body{
 .amount-big.income-color{color:var(--income);}
 .amount-big.cushion-color{color:var(--cushion);}
 .amount-currency{font-size:20px;color:var(--muted);font-weight:400;}
- 
+
 .form-section{padding:0 20px;margin-bottom:20px;}
 .form-label{font-size:12px;color:var(--muted);margin-bottom:8px;display:block;}
 .form-input{width:100%;background:rgba(255,255,255,0.07);border:0.5px solid var(--border);
@@ -130,7 +130,7 @@ body{
   font-family:'Space Grotesk',sans-serif;outline:none;}
 .form-input:focus{border-color:rgba(180,224,64,0.4);}
 .form-input::placeholder{color:var(--muted);}
- 
+
 .cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;}
 .cat-item{background:rgba(255,255,255,0.06);border-radius:14px;padding:10px 6px;
   text-align:center;cursor:pointer;border:0.5px solid transparent;transition:all .15s;}
@@ -139,43 +139,43 @@ body{
 .cat-item .cat-emoji{font-size:20px;display:block;margin-bottom:4px;}
 .cat-item .cat-name{font-size:9px;color:var(--muted);line-height:1.2;}
 .cat-item.selected .cat-name{color:var(--lime);}
- 
+
 .currency-row{display:flex;gap:8px;}
 .currency-btn{flex:1;padding:12px 8px;border-radius:14px;background:rgba(255,255,255,0.06);
   border:0.5px solid transparent;font-size:13px;font-weight:500;color:var(--muted);
   text-align:center;cursor:pointer;font-family:'Space Grotesk',sans-serif;transition:all .15s;}
 .currency-btn.selected{border-color:var(--lime);color:var(--lime);background:rgba(180,224,64,0.1);}
- 
+
 .save-btn{display:block;width:calc(100% - 40px);margin:0 20px 20px;padding:16px;
   background:var(--lime);color:#0D1209;border-radius:50px;font-size:15px;font-weight:700;
   text-align:center;cursor:pointer;border:none;font-family:'Space Grotesk',sans-serif;
   transition:transform .1s;box-shadow:0 4px 20px rgba(180,224,64,0.3);}
 .save-btn:active{transform:scale(0.98);}
 .save-btn:disabled{opacity:0.4;cursor:not-allowed;}
- 
+
 /* TRANSACTIONS SCREEN */
 .screen-header{padding:56px 20px 16px;display:flex;align-items:center;gap:12px;}
 .screen-header h1{font-size:24px;font-weight:700;}
- 
+
 .filter-row{display:flex;gap:8px;padding:0 20px 16px;overflow-x:auto;}
 .filter-row::-webkit-scrollbar{display:none;}
 .filter-btn{padding:7px 16px;border-radius:50px;font-size:12px;font-weight:500;
   background:rgba(255,255,255,0.07);color:var(--muted);border:0.5px solid transparent;
   white-space:nowrap;cursor:pointer;font-family:'Space Grotesk',sans-serif;flex-shrink:0;}
 .filter-btn.active{background:var(--lime);color:#0D1209;border-color:transparent;}
- 
+
 /* ANALYTICS SCREEN */
 .period-row{display:flex;gap:8px;padding:0 20px 20px;}
 .period-btn{padding:8px 18px;border-radius:50px;font-size:13px;font-weight:500;
   background:rgba(255,255,255,0.07);color:var(--muted);border:none;
   cursor:pointer;font-family:'Space Grotesk',sans-serif;flex-shrink:0;}
 .period-btn.active{background:var(--lime);color:#0D1209;}
- 
+
 .summary-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 20px 20px;}
 .summary-card{background:var(--card);border-radius:20px;padding:16px;border:0.5px solid var(--border);}
 .summary-card-label{font-size:11px;color:var(--muted);margin-bottom:4px;}
 .summary-card-value{font-size:20px;font-weight:700;letter-spacing:-0.5px;}
- 
+
 .chart-container{margin:0 20px 20px;background:var(--card);border-radius:20px;
   padding:16px;border:0.5px solid var(--border);}
 .chart-title{font-size:13px;font-weight:600;margin-bottom:16px;}
@@ -187,7 +187,7 @@ body{
 .bar.income-bar{background:var(--income);}
 .bar.expense-bar{background:var(--expense);}
 .bar-month{font-size:10px;color:var(--muted);}
- 
+
 .cat-analytics{padding:0 20px;}
 .cat-analytics-title{font-size:13px;font-weight:600;margin-bottom:12px;}
 .cat-analytics-item{display:flex;align-items:center;gap:10px;padding:8px 0;
@@ -196,7 +196,7 @@ body{
 .cat-analytics-bar-bg{flex:1;background:rgba(255,255,255,0.07);border-radius:4px;height:6px;overflow:hidden;}
 .cat-analytics-bar-fill{height:100%;background:var(--expense);border-radius:4px;}
 .cat-analytics-amount{font-size:12px;font-weight:500;min-width:60px;text-align:right;}
- 
+
 /* CUSHION SCREEN */
 .cushion-screen{padding:56px 20px 20px;}
 .cushion-title{font-size:28px;font-weight:700;margin-bottom:4px;}
@@ -212,7 +212,7 @@ body{
 .cushion-btn.withdraw{background:rgba(255,255,255,0.08);color:var(--white);
   border:0.5px solid var(--border);}
 .cushion-history-title{font-size:13px;font-weight:600;margin-bottom:12px;}
- 
+
 /* MODAL */
 .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:200;
   display:none;align-items:flex-end;justify-content:center;}
@@ -231,7 +231,7 @@ body{
 .modal-confirm{flex:1;padding:14px;border-radius:50px;background:var(--cushion);
   color:#0D1209;border:none;font-size:14px;font-weight:600;cursor:pointer;
   font-family:'Space Grotesk',sans-serif;}
- 
+
 /* PIN SCREEN */
 .pin-screen{position:fixed;inset:0;background:
   radial-gradient(ellipse 60% 50% at 20% 10%, rgba(72,120,20,0.8) 0%, transparent 60%),
@@ -253,16 +253,16 @@ body{
 .pin-key.del{font-size:18px;}
 .pin-hint{font-size:12px;color:var(--muted);margin-top:20px;}
 .pin-error{color:var(--expense);font-size:13px;margin-top:8px;height:20px;}
- 
+
 /* PIN SETUP */
 .pin-setup-step{font-size:14px;color:var(--muted);margin-bottom:8px;}
- 
+
 /* Utilities */
 .hidden{display:none!important;}
 </style>
 </head>
 <body>
- 
+
 <!-- PIN SCREEN -->
 <div class="pin-screen" id="pin-screen">
   <div class="pin-logo">💸</div>
@@ -291,17 +291,17 @@ body{
   </div>
   <div class="pin-hint" id="pin-hint">Введи PIN для входу</div>
 </div>
- 
+
 <!-- MAIN APP -->
 <div class="app" id="main-app" style="display:none;">
- 
+
   <!-- HOME SCREEN -->
   <div class="screen active" id="screen-home">
     <div class="home-header">
       <div class="home-greeting">Привіт 👋</div>
       <div class="home-title">тран<em>ZHYRA</em></div>
     </div>
- 
+
     <div class="balance-card">
       <div class="balance-label">Загальний баланс</div>
       <div class="balance-amount">
@@ -327,7 +327,7 @@ body{
         </div>
       </div>
     </div>
- 
+
     <div class="section-header">
       <div class="section-title">Останні транзакції</div>
       <div class="section-link" onclick="showScreen('screen-transactions')">Всі →</div>
@@ -339,7 +339,7 @@ body{
       </div>
     </div>
   </div>
- 
+
   <!-- TRANSACTIONS SCREEN -->
   <div class="screen" id="screen-transactions">
     <div class="screen-header">
@@ -353,7 +353,7 @@ body{
     </div>
     <div class="tx-list" id="all-tx-list"></div>
   </div>
- 
+
   <!-- ADD SCREEN -->
   <div class="screen" id="screen-add">
     <div class="add-header">
@@ -361,24 +361,24 @@ body{
       <div class="add-title">Нова транзакція</div>
       <div style="width:36px;"></div>
     </div>
- 
+
     <div class="type-toggle">
       <button class="type-btn active-expense" id="type-expense" onclick="setType('expense')">Витрата</button>
       <button class="type-btn" id="type-income" onclick="setType('income')">Дохід</button>
       <button class="type-btn" id="type-cushion" onclick="setType('cushion')">Подушка</button>
     </div>
- 
+
     <div class="amount-display">
       <input type="number" class="amount-big expense-color" id="amount-input"
         placeholder="0.00" inputmode="decimal" step="0.01" min="0">
       <div class="amount-currency" id="amount-currency-label">zł</div>
     </div>
- 
+
     <div class="form-section" id="cat-section">
       <label class="form-label">Категорія</label>
       <div class="cat-grid" id="cat-grid"></div>
     </div>
- 
+
     <div class="form-section">
       <label class="form-label">Валюта</label>
       <div class="currency-row">
@@ -388,15 +388,15 @@ body{
         <button class="currency-btn" onclick="setCurrency('USD',this)">$ USD</button>
       </div>
     </div>
- 
+
     <div class="form-section">
       <label class="form-label">Примітка</label>
       <input type="text" class="form-input" id="note-input" placeholder="Необов'язково...">
     </div>
- 
+
     <button class="save-btn" id="save-btn" onclick="saveTransaction()">Зберегти</button>
   </div>
- 
+
   <!-- ANALYTICS SCREEN -->
   <div class="screen" id="screen-analytics">
     <div class="screen-header"><h1>Аналітика</h1></div>
@@ -424,7 +424,7 @@ body{
       <div id="cat-breakdown"></div>
     </div>
   </div>
- 
+
   <!-- CUSHION SCREEN -->
   <div class="screen" id="screen-cushion">
     <div class="cushion-screen">
@@ -443,7 +443,7 @@ body{
       <div class="tx-list" id="cushion-history" style="padding:0;"></div>
     </div>
   </div>
- 
+
   <!-- BOTTOM NAV -->
   <nav class="nav">
     <button class="nav-btn active" id="nav-home" onclick="showScreen('screen-home')">
@@ -469,7 +469,7 @@ body{
     </button>
   </nav>
 </div>
- 
+
 <!-- CUSHION MODAL -->
 <div class="modal-overlay" id="cushion-modal">
   <div class="modal">
@@ -481,7 +481,7 @@ body{
     </div>
   </div>
 </div>
- 
+
 <script>
 // ==================== DATA ====================
 const CATEGORIES_EXPENSE = [
@@ -507,10 +507,10 @@ const CATEGORIES_INCOME = [
   {id:'gift',name:'Подарунок',emoji:'🎁'},
 ];
 const CURRENCY_SYMBOLS = {PLN:'zł',UAH:'₴',EUR:'€',USD:'$'};
- 
+
 function getData(){return JSON.parse(localStorage.getItem('tranzhyra_data')||'{"transactions":[],"cushion":0}')}
 function saveData(d){localStorage.setItem('tranzhyra_data',JSON.stringify(d))}
- 
+
 // ==================== PIN ====================
 let pinBuffer='', pinStep='enter', pinFirstPin='';
 function initPin(){
@@ -574,7 +574,7 @@ function unlockApp(){
   document.getElementById('main-app').style.display='flex';
   refreshAll();
 }
- 
+
 // ==================== NAVIGATION ====================
 function showScreen(id){
   document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
@@ -588,7 +588,7 @@ function showScreen(id){
   if(id==='screen-analytics')refreshAnalytics('month');
   if(id==='screen-cushion')refreshCushion();
 }
- 
+
 // ==================== ADD TRANSACTION ====================
 let currentType='expense', currentCurrency='PLN';
 function initAddScreen(){
@@ -650,7 +650,7 @@ function saveTransaction(){
   currentType='expense'; setType('expense');
   showScreen('screen-home');
 }
- 
+
 // ==================== DISPLAY HELPERS ====================
 function fmtAmount(amount,currency,type){
   const sym=CURRENCY_SYMBOLS[currency]||currency;
@@ -675,7 +675,7 @@ function renderTxList(txs,container){
       </div>
     </div>`).join('');
 }
- 
+
 // ==================== HOME ====================
 function refreshHome(){
   const d=getData();
@@ -697,7 +697,7 @@ function refreshHome(){
   const recent=d.transactions.slice(0,5);
   renderTxList(recent,document.getElementById('home-tx-list'));
 }
- 
+
 // ==================== TRANSACTIONS ====================
 let currentFilter='all';
 function refreshTransactions(filter){
@@ -714,7 +714,7 @@ function filterTx(filter,btn){
   btn.classList.add('active');
   refreshTransactions(filter);
 }
- 
+
 // ==================== ANALYTICS ====================
 let currentPeriod='month';
 function refreshAnalytics(period){
@@ -783,7 +783,7 @@ function renderCatBreakdown(txs){
       <div class="cat-analytics-amount">zł ${c.total.toFixed(0)}</div>
     </div>`).join('')||'<div style="color:var(--muted);font-size:13px;padding:16px 0;">Немає витрат за цей період</div>';
 }
- 
+
 // ==================== CUSHION ====================
 function refreshCushion(){
   const d=getData();
@@ -823,7 +823,7 @@ function confirmCushion(){
   refreshCushion();
   refreshHome();
 }
- 
+
 // ==================== INIT ====================
 function refreshAll(){refreshHome();}
 initPin();
@@ -831,4 +831,3 @@ initAddScreen();
 </script>
 </body>
 </html>
- 
